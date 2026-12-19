@@ -1,6 +1,6 @@
 {
   "stage": "picture",
-  "checked_at": "2026-12-19T07:10:05.761634+05:30",
+  "checked_at": "2026-12-19T12:26:47.952235+05:30",
   "pass": false,
   "reason": "KEI_I2V_KEY missing",
   "must_fix": [
